@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="-aCRRaWp8-3s0sTMTVlO">
+    <mxGraphModel dx="842" dy="584" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="7Ac6Mtn6NMdXd-gP_f1x-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="student&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="7Ac6Mtn6NMdXd-gP_f1x-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="full name" vertex="1">
+          <mxGeometry height="60" width="90" x="155" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="7Ac6Mtn6NMdXd-gP_f1x-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="sách" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="7Ac6Mtn6NMdXd-gP_f1x-7" edge="1" parent="1" source="7Ac6Mtn6NMdXd-gP_f1x-8" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="7Ac6Mtn6NMdXd-gP_f1x-6" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="380" y="340" as="sourcePoint" />
+            <mxPoint x="480" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Ac6Mtn6NMdXd-gP_f1x-9" edge="1" parent="1" source="7Ac6Mtn6NMdXd-gP_f1x-1" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="7Ac6Mtn6NMdXd-gP_f1x-8" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="260" y="240" as="sourcePoint" />
+            <mxPoint x="470" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7Ac6Mtn6NMdXd-gP_f1x-8" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="mượn&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="330" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="7Ac6Mtn6NMdXd-gP_f1x-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;id&lt;/u&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="80" x="150" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="7Ac6Mtn6NMdXd-gP_f1x-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;id&lt;/u&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="80" x="480" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="7Ac6Mtn6NMdXd-gP_f1x-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="full name" vertex="1">
+          <mxGeometry height="60" width="90" x="485" y="290" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
